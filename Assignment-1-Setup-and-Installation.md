@@ -1,0 +1,23 @@
+# System Load Stats
+
+System Requirements
+  * Python 2.7
+  * Node ^8.1.2 (https://nodejs.org/en/download/)
+  * MySQL ^14.14 (https://dev.mysql.com/doc/refman/5.5/en/linux-installation.html)
+  * Angular ^2.4 (https://www.npmjs.com/package/angular)
+  * npm ^5.3.0 (https://docs.npmjs.com/getting-started/installing-node)
+  * Express ^4.15.0 (`npm install -g express && npm install express-generator -g`)
+  
+Python required packages
+  * MySQLdb (https://stackoverflow.com/questions/25865270/how-to-install-python-mysqldb-module-using-pip)
+  * psutil (`pip install psutil`)
+ 
+Building and Running the system
+  * Start the MySQL service on your system
+  * Ensure that there is a database named `test` in MySQL or create it, if it does not exist
+  * Edit the getLoad.py, getInterrupts.py, nodemon/app.js & nodemon2/app.js and enter the login credentials for MySQL
+  * In the userInterface directory run command `npm install` followed by `ng serve`
+  * In the nodemon & nodemon2 directories run `npm install`
+  * Run both the python scripts getLoad.py and getInterrupts.py
+  * Run `node app.js` in both nodemon and nodemon2 directories
+  * Open a web browser and visit `http://localhost:4200` to view system statistics
