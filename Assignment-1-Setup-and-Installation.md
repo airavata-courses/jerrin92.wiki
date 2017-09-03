@@ -16,7 +16,7 @@ Building and Running the system
   * Start the MySQL service on your system
   * Ensure that there is a database named `test` in MySQL or create it, if it does not exist
   * Edit the getLoad.py, getInterrupts.py, nodemon/app.js & nodemon2/app.js and change the MySQL credentials and port as per your local MySQL installation
-  * In the userInterface directory run command `npm install` followed by `ng serve`
+  * In the userInterface directory run command `npm install` followed by `npm start`
   * In the nodemon & nodemon2 directories run `npm install`
   * Run both the python scripts getLoad.py and getInterrupts.py
   * Run `node app.js` in both nodemon and nodemon2 directories
