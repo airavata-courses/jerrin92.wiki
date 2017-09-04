@@ -1,6 +1,8 @@
 # System Stats:
 
-The project involves collecting the system statistics (currently load and interrupts) and converting the data to a graph which could be viewed on a browser. This project uses micro service architecture which is the objective of the assignment. Following are the installation guidelines:
+The project involves collecting the system statistics (currently load and interrupts) and converting the data to a graph which could be viewed on a browser. This project uses micro service architecture which is the objective of the assignment. There are 2 graphs of which one of them is Load and the other is Interrupt count. The data collection begins at the Python scripts getInterrupts.py and getLoad.py. The scripts get the data and insert it into the mysql. There are 2 node services that read from the db and converts it into json object and serves through http. The userInterface which is in angular would get/request the data for the 2 graphs from these services. 
+
+Following are the installation guidelines:
 
 System Requirements
   * Python 2.7
