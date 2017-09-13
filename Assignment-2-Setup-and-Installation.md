@@ -28,6 +28,6 @@ Go to ms2 dir
 docker run -it --name mstwo1 -p 3001:3001 --link some-rabbit:rabbithost --link mysql-cont:mysqlhost ms2`
 
 **User Interface:**
-Go to userInterface directory
+`Go to userInterface directory
 npm install
-ng serve
+ng serve`
