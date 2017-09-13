@@ -30,3 +30,4 @@ Build Image:
 * cd userInterface
 * `npm install`
 * `ng serve`
+* Visit: 'localhost:4200'
