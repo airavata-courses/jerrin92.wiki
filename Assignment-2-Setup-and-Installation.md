@@ -27,6 +27,6 @@ Build Image:
 * `docker run -it --name mstwo1 -p 3001:3001 --link some-rabbit:rabbithost --link mysql-cont:mysqlhost ms2`
 
 **User Interface:**
-* `Go to userInterface directory
+* cd userInterface
 * `npm install`
 * `ng serve`
