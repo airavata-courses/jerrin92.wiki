@@ -4,6 +4,7 @@ Communication between the gateway and micro services is through Rabbitmq.
 The services which include the gateway and microservices are dockerized and deployed on JetStream. The ui is not dockerized. The build and deployment on the JetStream are automated using Jenkins.
 
 URL : http://149.165.168.88:4201/ - Test the website.
+
 Jenkins url: http://149.165.168.88:8080
 
 To set up the project on the local machine:
