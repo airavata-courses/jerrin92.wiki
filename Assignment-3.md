@@ -5,3 +5,6 @@
 3. Replace the default haproxy.cfg with haproxy.cfg in the Django-fork
 4. Replace the backend server IP address with the IP address of the other 3 servers
 5. Access the loadbalancer ip on your browser.
+
+
+Currently, has configured HAProxy load balancer to send requests in a round robin fashion to the portal servers. However, service discovery is not yet implemented. As of now, you need to manually add the IP address of portal servers to the HAProxy. The load balancer is also a single point of failure.
