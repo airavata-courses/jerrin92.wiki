@@ -2,8 +2,8 @@ Before you begin, install ansible on your local machine or on the machine from w
 
 1. Clone Django Portal or get the ansible directory from the load-balancing branch
 2. Launch empty 6 or more centos7 servers on tacc. (1 haproxy instance, 3 consul server instance, any number of Django instances)
-3. Ensure that the login user of tacc is centos and key of your local machine or the machine where you are running ansible is added to the hosts.
-4. Add the apache airavata django portal's settings_local to ansible/roles/consul-client/files/settings_local.py
+3. Ensure that the login user of tacc is centos and key of your local machine or the machine where you are running ansible is added to the hosts and centos can sudo without password. (Tip: Choose JS-API-Featured-Centos7-Oct-21-2017 8.GB image)
+4. Add the apache airavata django portal's settings_local.py to ansible/roles/consul-client/files/settings_local.py
 5. Ensure that the load balancer server's public IP is in the allowed hosts of settings_local.py
 6. Add the private IP of ConsulSevers to ansible/roles/basic/files/serverlist.txt
 7. Add all the public IP's of the server under the appropriate tags of ansible/hosts
