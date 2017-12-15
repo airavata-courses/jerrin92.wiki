@@ -1,3 +1,6 @@
+#### PDF:
+PDF version with images is available at https://goo.gl/o9wFXh
+
 # Load Balancing Django Portal
 
 ## What is Load Balancing?
