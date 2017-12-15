@@ -49,8 +49,6 @@ In order to support election, there are always odd number of consul servers. In 
 ### Load Balancer Server
 The load balancer server has HAProxy installed. In addition, it has a consul agent as well as consul template running on the same. The consul agent registers itself to the consul cluster. The consul template would render the haproxy’s configuration file “/etc/haproxy/haproxy.cfg” updating it whenever a change in the portal server has occurred. Consul template is connected to the consul agent running locally. The consul template file is located at “/home/consul/haproxy.ctmpl”
 
-## Architecture Diagram
-
 ## Implementation Example
 In the following example, the Django portal runs on 3 portal servers. Copied below are the HAProxy configuration file and the status of the nodes as seen from one of the consul server.
 
